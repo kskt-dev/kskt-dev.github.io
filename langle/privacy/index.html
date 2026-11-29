@@ -25,7 +25,7 @@
     </header>
     <main class="wrap policy">
       <h1>Privacy policy</h1>
-      <p class="p date">Last updated 27 November 2026</p>
+      <p class="p date">Last updated 29 November 2026</p>
       <p class="p">
         <strong>Langle has no servers.</strong> It saves your data only on your
         device and in your own cloud services: your browser's sync and, if you
@@ -43,12 +43,20 @@
       <h2 class="h2">What Langle reads</h2>
       <ul class="p">
         <li>
-          <strong>Pages.</strong> On the pages you open, Langle reads the page's
-          language. On a page in the language you are learning, it reads the
-          text near what you are looking at, to highlight words and show their
-          meanings. When a page does not state its language, Langle gives the
-          first 2,000 characters of its text to Chrome's built-in language
-          detection.
+          <strong>Pages.</strong> On the pages where Langle runs, Langle reads
+          the page's language. On a page in the language you are learning, it
+          reads the text near what you are looking at, to highlight words and
+          show their meanings. When a page does not state its language, Langle
+          gives the first 2,000 characters of its text to Chrome's built-in
+          language detection.
+        </li>
+        <li>
+          <strong>The toolbar popup.</strong> When you open Langle's toolbar
+          popup on a site where Langle does not run yet, Langle reads that tab's
+          web address and the language its page states, only to show the site's
+          “On this site” switch. Chrome itself marks Langle's icon on pages that
+          state the language you are learning, from rules Langle gives it;
+          Langle does not see those pages.
         </li>
         <li>
           <strong>YouTube and Netflix.</strong> Langle reads the title and the
@@ -62,16 +70,33 @@
           site. Langle never downloads video or audio.
         </li>
         <li>
-          Page text and subtitles are processed in your browser. Langle does not
-          send them anywhere, except to Chrome's built-in AI and translator as
-          described under “Other services”. In the Chrome Web Store's terms,
-          this is website content.
+          <strong>PDFs.</strong> When you open Langle's toolbar popup on a tab,
+          Langle checks whether the tab shows a PDF, and if so offers “Open in
+          Langle PDF Viewer”. When you press it, Langle downloads that PDF again
+          from its web address, with your cookies for that site as the tab used
+          them, and opens it in Langle's own viewer in the same tab. That copy
+          waits in Langle's storage in this browser until the viewer opens it,
+          and is removed then, or after 10 minutes at most. Opening the PDF
+          again later (a reload, or a place in the word list) downloads it again
+          only from a site you turned Langle on for. A PDF file from your
+          computer is opened only when you pick it or drop it on the viewer, and
+          Langle reads only that file. In the viewer, Langle reads the PDF's
+          text as it reads a page's.
+        </li>
+        <li>
+          Page text, PDF text and subtitles are processed in your browser.
+          Langle does not send them anywhere, except to Chrome's built-in AI and
+          translator as described under “Other services”. In the Chrome Web
+          Store's terms, this is website content.
         </li>
         <li>
           You choose where Langle runs: Settings → Sites (YouTube, Netflix,
           “Articles on other sites”, and the “Never run on” list), and “On this
-          site” in the toolbar popup. Langle runs in private (incognito) windows
-          only if you allow it in Chrome's extension settings.
+          site” in the toolbar popup. On an article site, turning “On this site”
+          on asks Chrome for access to that site, and turning it off gives the
+          access back; Chrome's extension settings list the sites. Langle runs
+          in private (incognito) windows only if you allow it in Chrome's
+          extension settings.
         </li>
       </ul>
 
@@ -85,29 +110,38 @@
         <li>
           <strong>Your words.</strong> Each word or phrase you save, its status
           (New, Learning or Known) and your note, together with the sentence you
-          saved it from and the web address and title of that page or video.
-          When you meet a saved word again where Langle runs, Langle adds that
-          sentence and its source to the word under “Seen elsewhere”. It keeps
-          up to 50 of these per word and drops the oldest first. This happens
-          whether or not the sentence history is on.
+          saved it from and the web address and title of that page, PDF or video
+          (for a PDF, also the page number). When you meet a saved word again
+          where Langle runs, Langle adds that sentence and its source to the
+          word under “Seen elsewhere”. It keeps up to 50 of these per word and
+          drops the oldest first. This happens whether or not the sentence
+          history is on. For a PDF file from your computer, Langle keeps the
+          PDF's title (or the file name) and a fingerprint of the file's
+          contents instead of a web address; it does not keep the file.
+        </li>
+        <li>
+          <strong>Saved sentences.</strong> A subtitle sentence you save from a
+          video's transcript, as it is written, with its translation, its time
+          in the video, and the video's web address and title. Nothing is saved
+          this way in private windows.
         </li>
         <li>
           <strong>Your meanings.</strong> The dictionary meaning you chose for a
           word in a sentence.
         </li>
         <li>
-          <strong>Sentence history.</strong> It is on by default. For each page
-          and video where Langle runs, it holds the web address, title, language
-          and when you saw it, and the sentences that came into view or played,
-          with their translation if one was shown. With it, the dictionary can
-          show where you met a word before you saved it. It is never kept from
-          sites on your “Never run on” list or sites where Langle is off. It is
-          limited to 50 MB. When it goes over, Langle removes the oldest pages
-          and videos until it is under 45 MB. Turn it off with “Keep sentence
-          history” in Settings → Sentence history; what is already kept stays
-          until you clear it. In the Chrome Web Store's terms, the web addresses
-          and titles are web history, and the record of what came into view or
-          played is user activity.
+          <strong>Sentence history.</strong> It is on by default. For each page,
+          PDF and video where Langle runs, it holds the web address, title,
+          language and when you saw it, and the sentences that came into view or
+          played, with their translation if one was shown. With it, the
+          dictionary can show where you met a word before you saved it. It is
+          never kept from sites on your “Never run on” list or sites where
+          Langle is off. It is limited to 50 MB. When it goes over, Langle
+          removes the oldest pages and videos until it is under 45 MB. Turn it
+          off with “Keep sentence history” in Settings → Sentence history; what
+          is already kept stays until you clear it. In the Chrome Web Store's
+          terms, the web addresses and titles are web history, and the record of
+          what came into view or played is user activity.
         </li>
         <li>
           <strong>AI explanations.</strong> An explanation Chrome's built-in AI
@@ -122,6 +156,11 @@
         <li>
           <strong>Settings</strong>, including your language pair and your site
           lists.
+        </li>
+        <li>
+          <strong>Sites you opened the popup on:</strong> the site names only,
+          in this browser and not synced, so Langle's icon is marked on a new
+          site once.
         </li>
         <li>
           <strong>Device details:</strong> whether you agreed to the first-run
@@ -144,9 +183,9 @@
       </p>
       <p class="p">
         <strong>Export and import.</strong> Export in Settings → Backup saves
-        your words, their sources and sentences, and your meanings to a file you
-        choose (the sentence history is not included). Import reads a file you
-        pick. Langle sends these files nowhere.
+        your words, their sources and sentences, your saved sentences and your
+        meanings to a file you choose (the sentence history is not included).
+        Import reads a file you pick. Langle sends these files nowhere.
       </p>
 
       <h2 class="h2">Browser sync</h2>
@@ -185,12 +224,12 @@
         <li>
           <strong>What goes there.</strong> Your words with their status and
           notes, their sources and sentences (“Seen elsewhere” included), your
-          meanings, your settings, and your sentence history unless you turn off
-          “Also save to Google Drive” in Settings → Sentence history. In Drive,
-          the sentence history keeps the newest 50 MB across all your devices.
-          The files are compressed and stored per device, under that device's
-          random id. Your other devices that you connect can then use the same
-          words and history.
+          saved sentences, your meanings, your settings, and your sentence
+          history unless you turn off “Also save to Google Drive” in Settings →
+          Sentence history. In Drive, the sentence history keeps the newest 50
+          MB across all your devices. The files are compressed and stored per
+          device, under that device's random id. Your other devices that you
+          connect can then use the same words and history.
         </li>
         <li>
           <strong>How.</strong> Your browser sends the files straight to Google
@@ -400,6 +439,11 @@
           list removes the word with its sentences and your meanings for it. A
           small record that it was removed is kept, so your other devices remove
           it too.
+        </li>
+        <li>
+          <strong>A saved sentence:</strong> pressing its bookmark again, or
+          “Remove” in the Word list, removes it. A small record that it was
+          removed is kept, so your other devices remove it too.
         </li>
         <li>
           <strong>Language data:</strong> Settings → Languages removes the data
