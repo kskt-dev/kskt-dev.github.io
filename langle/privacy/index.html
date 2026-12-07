@@ -7,7 +7,7 @@
     <title>Privacy policy · Langle</title>
     <meta
       name="description"
-      content="How the Langle extension for Chrome handles your data: what it reads, what it keeps on your device, what it saves to your browser's sync and your Google Drive, and how to delete it."
+      content="How the Langle extension for Chrome and the Langle app for iPhone handle your data: what they read, what they keep on your device, what they save to your browser's sync and your Google Drive, the ads in the iPhone app, and how to delete it."
     />
     <link rel="icon" type="image/png" href="../icon.png" />
     <link rel="stylesheet" href="../style.css" />
@@ -25,7 +25,7 @@
     </header>
     <main class="wrap policy">
       <h1>Privacy policy</h1>
-      <p class="p date">Last updated 29 November 2026</p>
+      <p class="p date">Last updated 7 December 2026</p>
       <p class="p">
         <strong>Langle has no servers.</strong> It saves your data only on your
         device and in your own cloud services: your browser's sync and, if you
@@ -38,6 +38,18 @@
         vocabulary on the pages and videos you read. It uses your data only for
         that. It starts reading pages only after you choose “Agree and continue”
         on its first-run screen, titled “How Langle uses your data”.
+      </p>
+      <p class="p">
+        Langle is also an app for iPhone that runs the same Langle on YouTube,
+        Prime Video and web pages opened in it. What this policy says about the
+        extension applies to the app too, with the differences under “<a
+          href="#iphone-app"
+          >The Langle app for iPhone</a
+        >”. The app shows banner ads from Google AdMob, and Google's ads
+        software in the app collects data of its own, as described under “<a
+          href="#ads"
+          >Ads in the iPhone app</a
+        >”. Langle gives the ads none of your words, pages or history.
       </p>
 
       <h2 class="h2">What Langle reads</h2>
@@ -54,9 +66,9 @@
           <strong>The toolbar popup.</strong> When you open Langle's toolbar
           popup on a site where Langle does not run yet, Langle reads that tab's
           web address and the language its page states, only to show the site's
-          “On this site” switch. Chrome itself marks Langle's icon on pages that
-          state the language you are learning, from rules Langle gives it;
-          Langle does not see those pages.
+          “Use Langle on this site” switch. Chrome itself marks Langle's icon on
+          pages that state the language you are learning, from rules Langle
+          gives it; Langle does not see those pages.
         </li>
         <li>
           <strong>YouTube and Netflix.</strong> Langle reads the title and the
@@ -91,12 +103,12 @@
         </li>
         <li>
           You choose where Langle runs: Settings → Sites (YouTube, Netflix,
-          “Articles on other sites”, and the “Never run on” list), and “On this
-          site” in the toolbar popup. On an article site, turning “On this site”
-          on asks Chrome for access to that site, and turning it off gives the
-          access back; Chrome's extension settings list the sites. Langle runs
-          in private (incognito) windows only if you allow it in Chrome's
-          extension settings.
+          “Articles on other sites”, and the “Never run on” list), and “Use
+          Langle on this site” in the toolbar popup. On an article site, turning
+          that switch on asks Chrome for access to that site, and turning it off
+          gives the access back; Chrome's extension settings list the sites.
+          Langle runs in private (incognito) windows only if you allow it in
+          Chrome's extension settings.
         </li>
       </ul>
 
@@ -280,14 +292,20 @@
           if that fails, unpkg (<code>unpkg.com</code>). As with any web
           request, these hosts receive your IP address and the names of the
           files requested, which show your language pair. They receive nothing
-          about the pages you read or your words. The files are data, not code,
-          and are checked against fingerprints that come with Langle. Their own
+          about the pages you read or your words. About twice a day Langle also
+          asks the npm registry (<code>registry.npmjs.org</code>) and the same
+          hosts whether newer data for your languages has been published. The
+          files are data, not code, and are checked against fingerprints that
+          come with Langle or in a list signed with Langle's key. Their own
           policies apply:
           <a
             href="https://www.jsdelivr.com/terms/privacy-policy"
             rel="noreferrer"
             >jsDelivr</a
-          >, <a href="https://unpkg.com/" rel="noreferrer">unpkg</a>.
+          >, <a href="https://unpkg.com/" rel="noreferrer">unpkg</a>,
+          <a href="https://docs.npmjs.com/policies/privacy" rel="noreferrer"
+            >npm</a
+          >.
         </li>
         <li>
           <strong>Google, for Drive.</strong> Only while you are connected:
@@ -347,28 +365,148 @@
           receives nothing from it.
         </li>
         <li>
-          <strong>Filter lists, in the phone app.</strong> The Langle phone app
-          blocks ads and trackers with three public filter lists, which it
-          downloads unchanged from their own sites: EasyList and EasyPrivacy
-          from <code>easylist.to</code> (if that fails,
-          <code>secure.fanboy.co.nz</code> or
-          <code>easylist-downloads.adblockplus.org</code>), and uBlock filters
-          from <code>ublockorigin.github.io</code> (if that fails, jsDelivr,
-          <code>cdn.jsdelivr.net</code>). The app first downloads them when you
-          press Start on the first-run screen, after you agree to it, and then,
-          while you use the app, again for each list once that list's own expiry
-          time has passed (every few days; for one part of uBlock filters, every
-          few hours), asking only whether the list has changed. These hosts
-          receive your IP address and which list is requested; they receive
-          nothing about the pages you open or your words. Whether blocking is
-          on, and the sites where you turned it off, are kept on the phone in
-          Langle's own storage. Nothing counts or records what was blocked. The
-          browser extension downloads no filter lists.
-        </li>
-        <li>
           <strong>Nothing else.</strong> Langle sends no analytics, crash
           reports or usage data. Errors are written only to the browser's
           console.
+        </li>
+      </ul>
+
+      <h2 class="h2" id="iphone-app">The Langle app for iPhone</h2>
+      <p class="p">
+        The app opens YouTube's mobile site, Prime Video and other web pages in
+        its own browser and runs Langle in them. It reads, keeps and sends what
+        the extension does, with these differences. It starts only after you
+        choose “Agree and continue” on its first-run screen.
+      </p>
+      <ul class="p">
+        <li>
+          <strong>No browser sync.</strong> Your words, settings and history
+          stay on the iPhone, in the app's own storage, unless you connect
+          Google Drive (see “Google Drive”).
+        </li>
+        <li>
+          <strong>Pages you open.</strong> The app loads pages straight from
+          their sites, as any browser does: the sites receive your IP address
+          and what a browser sends, may set cookies, and their own policies
+          apply. The app keeps the sites' cookies and website data on the
+          iPhone, as a browser does.
+        </li>
+        <li>
+          <strong>Search.</strong> Text you type in Home's search field that is
+          not a web address is sent to Google Search
+          (<code>www.google.com</code>) as a search. Search in a page's title
+          bar uses that site's own search. Text without a link that you share to
+          Langle from another app opens as a YouTube search.
+        </li>
+        <li>
+          <strong>Recent pages.</strong> For “Continue” on Home, the app keeps
+          the web address, title and site of the last 50 pages and videos you
+          opened in it, and for a video where you stopped. They are kept only on
+          the iPhone, never in Google Drive.
+        </li>
+        <li>
+          <strong>Pictures.</strong> Home shows video thumbnails from YouTube
+          (<code>i.ytimg.com</code>), and pictures and icons that pages name,
+          from those pages' sites. Each of these requests goes to that site.
+        </li>
+        <li>
+          <strong>A link you copied.</strong> When Home shows, the app asks iOS
+          whether the clipboard holds a web link, without reading it. It reads
+          the link only when you tap “Open the link you copied” (iOS may ask you
+          to allow pasting), and opens it. It keeps no copy of it.
+        </li>
+        <li>
+          <strong>Share → Langle.</strong> When you share a link or text to
+          Langle from another app, Langle receives that link or text, and the
+          title and preview the other app gives. It passes the link or text to
+          the app through the app's own storage on the iPhone and removes it
+          once the app has opened it.
+        </li>
+        <li>
+          <strong>Apple's translation.</strong> In place of Chrome's translator,
+          the app uses Apple's Translation framework on the iPhone: Langle gives
+          it the words and dictionary definitions it shows, the meanings in word
+          lists and, when a video has no subtitles in your language, the video's
+          subtitle lines. iOS asks before it downloads a language pair's models.
+        </li>
+        <li>
+          <strong>Apple Intelligence.</strong> In place of Chrome's built-in AI,
+          the app uses Apple's on-device model (Apple Intelligence's Foundation
+          Models), where the iPhone has it and it is turned on, and gives it
+          what is listed under “Chrome's built-in AI”. Its explanations are kept
+          as described under “AI explanations”.
+        </li>
+        <li>
+          <strong>Read aloud</strong> uses the iPhone's own speech voices.
+        </li>
+        <li>
+          <strong>No analytics.</strong> Langle's own code sends no analytics,
+          crash reports or usage data. If you chose in iOS to share analytics
+          with app developers, Apple may give the developer crash reports and
+          usage statistics that do not identify you.
+        </li>
+      </ul>
+
+      <h2 class="h2" id="ads">Ads in the iPhone app</h2>
+      <p class="p">
+        The app shows banner ads from Google AdMob on Langle's own screens
+        (Home, My words, Settings) and at the foot of the dictionary sheet,
+        never over a page and never during the first run. They come through
+        Google's Mobile Ads software (SDK) in the app. The ads keep the app
+        free; the extension has none.
+      </p>
+      <ul class="p">
+        <li>
+          <strong>What Langle gives the ads:</strong> nothing about you. Its ad
+          requests name only the ad space and, unless you allowed tracking, ask
+          for ads that are not personalized. Your words, the pages you read,
+          your history and your Google account are never given to the ads.
+        </li>
+        <li>
+          <strong>What Google's SDK collects</strong>, as Google states it for
+          the SDK: your IP address and the approximate location it shows, device
+          identifiers (the advertising identifier, IDFA, only if you allow
+          tracking), the ads shown and what you do with them, interactions with
+          the app such as launches and taps, and performance and crash data.
+          Google uses them to show and measure ads, for analytics and against
+          fraud. Google is responsible for this data under the
+          <a href="https://policies.google.com/privacy" rel="noreferrer"
+            >Google Privacy Policy</a
+          >; see also
+          <a
+            href="https://policies.google.com/technologies/partner-sites"
+            rel="noreferrer"
+            >How Google uses information from sites or apps that use its
+            services</a
+          >
+          and
+          <a
+            href="https://policies.google.com/technologies/ads"
+            rel="noreferrer"
+            >How Google uses cookies in advertising</a
+          >.
+        </li>
+        <li>
+          <strong>Tracking (App Tracking Transparency).</strong> At the end of
+          the first run, iOS asks whether Langle may track you across apps and
+          websites of other companies. If you allow it, Google's SDK may use the
+          IDFA and the ads can match your interests. If you choose “Ask App Not
+          to Track”, the SDK gets no IDFA and Langle asks for ads that are not
+          personalized. You can change this at any time in the iPhone's Settings
+          → Privacy &amp; Security → Tracking.
+        </li>
+        <li>
+          <strong>Consent in the EEA, the UK and Switzerland.</strong> There,
+          before the tracking question, Google's consent form (Google's User
+          Messaging Platform) asks whether Google and its ad partners may use
+          your data for ads, with “Consent”, “Do not consent” and “Manage
+          options”. Your choice is kept on the iPhone, and Google's SDK follows
+          it. Each time the app starts, it asks Google whether that choice is
+          still valid. Elsewhere no form is shown.
+        </li>
+        <li>
+          Deleting the app removes the choices kept on the iPhone; it asks again
+          the next time it is installed.
         </li>
       </ul>
 
@@ -454,6 +592,12 @@
           <strong>Everything on the device:</strong> uninstalling Langle removes
           everything it keeps in this browser. It does not remove what is in
           Chrome sync or Google Drive.
+        </li>
+        <li>
+          <strong>Everything in the iPhone app:</strong> deleting the app
+          removes everything it keeps on the iPhone, the website data of the
+          pages opened in it and your ad choices included. It does not remove
+          what is in Google Drive.
         </li>
         <li>
           <strong>Chrome sync:</strong> “Delete data” at
