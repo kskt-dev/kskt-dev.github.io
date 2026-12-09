@@ -1,4 +1,4 @@
-/* Langle's public site: one stylesheet for the home page and the privacy policy. */
+/* The privacy policy's stylesheet (the home page has its own, home.css). */
 
 :root {
   color-scheme: light;
@@ -127,75 +127,10 @@ main {
   flex-direction: column;
 }
 
-.home {
-  padding-top: 56px;
-  padding-bottom: 64px;
-  gap: 40px;
-}
-
 .policy {
   padding-top: 48px;
   padding-bottom: 64px;
   gap: 14px;
-}
-
-/* Home page */
-
-.hero {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-}
-
-.hero h1 {
-  margin: 0;
-  font-size: 40px;
-  line-height: 1.2;
-  font-weight: 700;
-  letter-spacing: -0.01em;
-}
-
-.hero p {
-  margin: 0;
-  font-size: 18px;
-  line-height: 1.55;
-  color: var(--body);
-}
-
-.features {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-}
-
-.f {
-  margin: 0;
-  font-size: 16px;
-  line-height: 1.55;
-  color: var(--body);
-}
-
-.ft {
-  display: block;
-  margin-bottom: 4px;
-  font-size: 17px;
-  font-weight: 600;
-  color: var(--text);
-}
-
-.support {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-.support h2 {
-  margin: 0;
-  font-size: 20px;
-  font-weight: 700;
 }
 
 /* Privacy policy */
@@ -261,19 +196,9 @@ code {
 /* Phones */
 
 @media (max-width: 480px) {
-  .home {
-    padding-top: 40px;
-    padding-bottom: 48px;
-    gap: 32px;
-  }
-
   .policy {
     padding-top: 36px;
     padding-bottom: 48px;
-  }
-
-  .hero h1 {
-    font-size: 32px;
   }
 
   .policy h1 {
