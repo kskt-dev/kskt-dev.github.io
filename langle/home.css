@@ -144,6 +144,7 @@ img {
 
 .top nav {
   display: flex;
+  align-items: center;
   gap: 26px;
   font-size: 15px;
 }
@@ -155,6 +156,60 @@ img {
 
 .top nav a:hover {
   color: var(--ink);
+}
+
+/* The language menu: a disclosure, no script; the list opens under it, at its right. */
+
+.langs {
+  position: relative;
+}
+
+.langs summary {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--body);
+  cursor: pointer;
+  list-style: none;
+}
+
+.langs summary::-webkit-details-marker {
+  display: none;
+}
+
+.langs summary:hover,
+.langs[open] summary {
+  color: var(--ink);
+}
+
+.langs ul {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+  z-index: 10;
+  min-width: 160px;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: 0 12px 32px rgba(20, 24, 43, 0.14);
+}
+
+.langs ul a {
+  display: block;
+  padding: 9px 12px;
+  border-radius: 8px;
+}
+
+.langs ul a:hover {
+  background: var(--paper);
+}
+
+.langs ul a[aria-current] {
+  color: var(--ink);
+  font-weight: 600;
 }
 
 /* Buttons */
@@ -916,6 +971,11 @@ a[data-app-store]:not([href]) {
     padding: 12px 10px;
   }
 
+  /* Long single words (German compounds, French "Synchronisation") break by the page's language. */
+  .ft th {
+    hyphens: auto;
+  }
+
   .ft thead th {
     width: 84px;
     padding: 18px 8px 12px;
@@ -953,7 +1013,7 @@ a[data-app-store]:not([href]) {
 }
 
 @media (max-width: 480px) {
-  .top nav a:first-child {
+  .top nav > a:first-child {
     display: none;
   }
 
