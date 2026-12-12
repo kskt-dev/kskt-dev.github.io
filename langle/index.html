@@ -3,7 +3,9 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Langle: Learn Languages with YouTube, Netflix &amp; Web Pages</title>
+    <title>
+      Langle: Learn Languages on YouTube &amp; Netflix, Free Chrome Extension
+    </title>
     <meta
       name="description"
       content="Learn languages from YouTube, Netflix, Prime Video, articles and PDFs. Tap or hover a word for its meaning and save it. Free Chrome extension and iPhone app."
@@ -21,6 +23,21 @@
     />
     <link
       rel="alternate"
+      hreflang="es"
+      href="https://kskt-dev.github.io/langle/es/"
+    />
+    <link
+      rel="alternate"
+      hreflang="fr"
+      href="https://kskt-dev.github.io/langle/fr/"
+    />
+    <link
+      rel="alternate"
+      hreflang="de"
+      href="https://kskt-dev.github.io/langle/de/"
+    />
+    <link
+      rel="alternate"
       hreflang="x-default"
       href="https://kskt-dev.github.io/langle/"
     />
@@ -32,7 +49,7 @@
     <meta property="og:site_name" content="Langle" />
     <meta
       property="og:title"
-      content="Langle: Learn Languages with YouTube, Netflix &amp; Web Pages"
+      content="Langle: Learn Languages on YouTube &amp; Netflix, Free Chrome Extension"
     />
     <meta
       property="og:description"
@@ -83,7 +100,19 @@
             },
             "publisher": {
               "@id": "https://kskt-dev.github.io/langle/#publisher"
-            }
+            },
+            "featureList": [
+              "Meaning on hover or tap",
+              "Highlight a phrase",
+              "Dual subtitles and a transcript",
+              "Video sites: YouTube, Netflix, Prime Video",
+              "Any web page",
+              "PDFs",
+              "Save words and phrases",
+              "Sync across devices",
+              "Export to Anki or CSV",
+              "Meaning in context with on-device AI"
+            ]
           },
           {
             "@type": "MobileApplication",
@@ -102,14 +131,120 @@
             },
             "publisher": {
               "@id": "https://kskt-dev.github.io/langle/#publisher"
-            }
+            },
+            "featureList": [
+              "Meaning on hover or tap",
+              "Highlight a phrase",
+              "Dual subtitles and a transcript",
+              "Video sites: YouTube, Prime Video",
+              "Any web page",
+              "Save words and phrases",
+              "Sync across devices",
+              "Export to Anki or CSV",
+              "Meaning in context with on-device AI"
+            ]
           },
           {
             "@type": "Organization",
             "@id": "https://kskt-dev.github.io/langle/#publisher",
             "name": "Langle",
             "url": "https://kskt-dev.github.io/langle/",
-            "logo": "https://kskt-dev.github.io/langle/apple-touch-icon.png"
+            "logo": "https://kskt-dev.github.io/langle/apple-touch-icon.png",
+            "email": "contact@langle.kskt.dev",
+            "sameAs": [
+              "https://chromewebstore.google.com/detail/dldcjcapnikfmodbgnnlbkilbcepnbnf"
+            ]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://kskt-dev.github.io/langle/#webpage",
+            "url": "https://kskt-dev.github.io/langle/",
+            "name": "Langle: Learn Languages on YouTube & Netflix, Free Chrome Extension",
+            "description": "Learn languages from YouTube, Netflix, Prime Video, articles and PDFs. Tap or hover a word for its meaning and save it. Free Chrome extension and iPhone app.",
+            "inLanguage": "en",
+            "about": [
+              {
+                "@id": "https://kskt-dev.github.io/langle/#chrome"
+              },
+              {
+                "@id": "https://kskt-dev.github.io/langle/#iphone"
+              }
+            ],
+            "publisher": {
+              "@id": "https://kskt-dev.github.io/langle/#publisher"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://kskt-dev.github.io/langle/#faq",
+            "url": "https://kskt-dev.github.io/langle/",
+            "inLanguage": "en",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Is Langle free?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes, every feature, with no premium tier, trial or sign-up. The iPhone app shows a small banner on its own screens, never on the video or page."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do I need an account?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Langle has no servers. Google Drive is optional and only you can open what Langle saves there."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I use it on my computer and phone together?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Connect the same Google Drive in both and your words stay the same."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is there an Android app or a Firefox version?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "An Android app is on the way. There is no Firefox version yet: Langle runs in Chrome on a computer and on iPhone."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Which level is it for?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Every level, from about 1,000 known words to 15,000."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I study my words in Anki?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Export as an Anki file or CSV, with each word's meaning and sentence."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Which languages can I learn?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "English, Spanish, French, German, Italian, Portuguese, Russian, Chinese, Japanese, Korean and Arabic, with meanings in 24 languages. The table above shows every pair."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How is Langle different from other language-learning extensions?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Every feature is free, where similar tools charge a subscription for extras. It works on any web page and on PDFs, not just video sites, and an iPhone app can share your word list. It colors only the words you probably don't know yet, for your level. And it needs no account and has no servers."
+                }
+              }
+            ]
           }
         ]
       }
@@ -142,6 +277,29 @@
           fill="none"
           stroke="#0b7f65"
           stroke-width="3.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </symbol>
+      <symbol id="globe" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+        >
+          <circle cx="12" cy="12" r="9" />
+          <path
+            d="M3 12h18M12 3c2.5 2.7 3.6 5.7 3.6 9s-1.1 6.3-3.6 9M12 3c-2.5 2.7-3.6 5.7-3.6 9s1.1 6.3 3.6 9"
+          />
+        </g>
+      </symbol>
+      <symbol id="caret" viewBox="0 0 10 10">
+        <path
+          d="M2 3.5l3 3 3-3"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
           stroke-linecap="round"
           stroke-linejoin="round"
         />
@@ -225,8 +383,35 @@
         >
         <nav aria-label="Sections">
           <a href="#devices">Chrome &amp; iPhone</a
-          ><a href="#languages">Languages</a><a href="#faq">FAQ</a
-          ><a class="lang" href="ja/" hreflang="ja" lang="ja">日本語</a>
+          ><a href="#languages">Languages</a><a href="#faq">FAQ</a>
+          <details class="langs">
+            <summary class="langs-now">
+              <svg width="16" height="16" aria-hidden="true">
+                <use href="#globe" /></svg
+              >English<svg width="10" height="10" aria-hidden="true">
+                <use href="#caret" />
+              </svg>
+            </summary>
+            <ul>
+              <li>
+                <a href="/langle/" aria-current="page" hreflang="en" lang="en"
+                  >English</a
+                >
+              </li>
+              <li>
+                <a href="/langle/ja/" hreflang="ja" lang="ja">日本語</a>
+              </li>
+              <li>
+                <a href="/langle/es/" hreflang="es" lang="es">Español</a>
+              </li>
+              <li>
+                <a href="/langle/fr/" hreflang="fr" lang="fr">Français</a>
+              </li>
+              <li>
+                <a href="/langle/de/" hreflang="de" lang="de">Deutsch</a>
+              </li>
+            </ul>
+          </details>
         </nav>
       </div>
     </header>
@@ -373,22 +558,18 @@
                 <td>
                   <span
                     class="yes"
-                    role="img"
-                    aria-label="Yes"
                     title="Meaning on hover or tap: Chrome extension"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">Yes</span></span
+                  >
                 </td>
                 <td>
-                  <span
-                    class="yes"
-                    role="img"
-                    aria-label="Yes"
-                    title="Meaning on hover or tap: iPhone app"
+                  <span class="yes" title="Meaning on hover or tap: iPhone app"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">Yes</span></span
+                  >
                 </td>
               </tr>
               <tr>
@@ -399,24 +580,18 @@
                   >
                 </th>
                 <td>
-                  <span
-                    class="yes"
-                    role="img"
-                    aria-label="Yes"
-                    title="Highlight a phrase: Chrome extension"
+                  <span class="yes" title="Highlight a phrase: Chrome extension"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">Yes</span></span
+                  >
                 </td>
                 <td>
-                  <span
-                    class="yes"
-                    role="img"
-                    aria-label="Yes"
-                    title="Highlight a phrase: iPhone app"
+                  <span class="yes" title="Highlight a phrase: iPhone app"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">Yes</span></span
+                  >
                 </td>
               </tr>
               <tr>
@@ -429,68 +604,48 @@
                 <td>
                   <span
                     class="yes"
-                    role="img"
-                    aria-label="Yes"
                     title="Dual subtitles and a transcript: Chrome extension"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">Yes</span></span
+                  >
                 </td>
                 <td>
                   <span
                     class="yes"
-                    role="img"
-                    aria-label="Yes"
                     title="Dual subtitles and a transcript: iPhone app"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">Yes</span></span
+                  >
                 </td>
               </tr>
               <tr>
                 <th scope="row"><span class="ff">Video sites</span></th>
                 <td>
                   <span class="sites"
-                    ><span
-                      class="si"
-                      role="img"
-                      aria-label="YouTube"
-                      title="YouTube"
+                    ><span class="si" title="YouTube"
                       ><svg width="30" height="21" aria-hidden="true">
                         <use href="#youtube" /></svg></span
-                    ><span
-                      class="si"
-                      role="img"
-                      aria-label="Netflix"
-                      title="Netflix"
+                    ><span class="si" title="Netflix"
                       ><svg width="30" height="30" aria-hidden="true">
                         <use href="#netflix" /></svg></span
-                    ><span
-                      class="si"
-                      role="img"
-                      aria-label="Prime Video"
-                      title="Prime Video"
+                    ><span class="si" title="Prime Video"
                       ><svg width="30" height="30" aria-hidden="true">
                         <use href="#prime" /></svg></span
-                  ></span>
+                    ><span class="vh">YouTube, Netflix, Prime Video</span></span
+                  >
                 </td>
                 <td>
                   <span class="sites"
-                    ><span
-                      class="si"
-                      role="img"
-                      aria-label="YouTube"
-                      title="YouTube"
+                    ><span class="si" title="YouTube"
                       ><svg width="30" height="21" aria-hidden="true">
                         <use href="#youtube" /></svg></span
-                    ><span
-                      class="si"
-                      role="img"
-                      aria-label="Prime Video"
-                      title="Prime Video"
+                    ><span class="si" title="Prime Video"
                       ><svg width="30" height="30" aria-hidden="true">
                         <use href="#prime" /></svg></span
-                  ></span>
+                    ><span class="vh">YouTube, Prime Video</span></span
+                  >
                 </td>
               </tr>
               <tr>
@@ -499,24 +654,18 @@
                   ><span class="fn">News, blogs, Wikipedia</span>
                 </th>
                 <td>
-                  <span
-                    class="yes"
-                    role="img"
-                    aria-label="Yes"
-                    title="Any web page: Chrome extension"
+                  <span class="yes" title="Any web page: Chrome extension"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">Yes</span></span
+                  >
                 </td>
                 <td>
-                  <span
-                    class="yes"
-                    role="img"
-                    aria-label="Yes"
-                    title="Any web page: iPhone app"
+                  <span class="yes" title="Any web page: iPhone app"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">Yes</span></span
+                  >
                 </td>
               </tr>
               <tr>
@@ -525,22 +674,16 @@
                   ><span class="fn">Langle PDF Viewer</span>
                 </th>
                 <td>
-                  <span
-                    class="yes"
-                    role="img"
-                    aria-label="Yes"
-                    title="PDFs: Chrome extension"
+                  <span class="yes" title="PDFs: Chrome extension"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">Yes</span></span
+                  >
                 </td>
                 <td>
-                  <span
-                    class="nope"
-                    role="img"
-                    aria-label="No"
-                    title="PDFs: not in the iPhone app"
-                    >—</span
+                  <span class="nope" title="PDFs: not in the iPhone app"
+                    ><span aria-hidden="true">—</span
+                    ><span class="vh">No</span></span
                   >
                 </td>
               </tr>
@@ -554,22 +697,18 @@
                 <td>
                   <span
                     class="yes"
-                    role="img"
-                    aria-label="Yes"
                     title="Save words and phrases: Chrome extension"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">Yes</span></span
+                  >
                 </td>
                 <td>
-                  <span
-                    class="yes"
-                    role="img"
-                    aria-label="Yes"
-                    title="Save words and phrases: iPhone app"
+                  <span class="yes" title="Save words and phrases: iPhone app"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">Yes</span></span
+                  >
                 </td>
               </tr>
               <tr>
@@ -583,22 +722,18 @@
                 <td>
                   <span
                     class="yes"
-                    role="img"
-                    aria-label="Yes"
                     title="Sync across devices: Chrome extension"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">Yes</span></span
+                  >
                 </td>
                 <td>
-                  <span
-                    class="yes"
-                    role="img"
-                    aria-label="Yes"
-                    title="Sync across devices: iPhone app"
+                  <span class="yes" title="Sync across devices: iPhone app"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">Yes</span></span
+                  >
                 </td>
               </tr>
               <tr>
@@ -608,22 +743,18 @@
                 <td>
                   <span
                     class="yes"
-                    role="img"
-                    aria-label="Yes"
                     title="Export to Anki or CSV: Chrome extension"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">Yes</span></span
+                  >
                 </td>
                 <td>
-                  <span
-                    class="yes"
-                    role="img"
-                    aria-label="Yes"
-                    title="Export to Anki or CSV: iPhone app"
+                  <span class="yes" title="Export to Anki or CSV: iPhone app"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">Yes</span></span
+                  >
                 </td>
               </tr>
               <tr>
@@ -639,22 +770,20 @@
                 <td>
                   <span
                     class="yes"
-                    role="img"
-                    aria-label="Yes"
                     title="Meaning in context with on-device AI: Chrome extension"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">Yes</span></span
+                  >
                 </td>
                 <td>
                   <span
                     class="yes"
-                    role="img"
-                    aria-label="Yes"
                     title="Meaning in context with on-device AI: iPhone app"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">Yes</span></span
+                  >
                 </td>
               </tr>
             </tbody>
@@ -664,7 +793,7 @@
       <div class="light">
         <section id="devices" class="wrap devices">
           <h2 class="band-title center">
-            Your computer and your phone,<br />one word list
+            Your computer and your phone, <br />one word list
           </h2>
           <div class="dev-grid">
             <div class="dev">
@@ -721,8 +850,8 @@
           <div class="center">
             <h2 class="band-title">Built for many languages</h2>
             <p class="lead">
-              24 languages today, <span>and more on the way</span>. Langle's own
-              screens come in 16.
+              Learn 11 languages, with meanings in 24,
+              <span>and more on the way</span>. Langle's own screens come in 17.
             </p>
           </div>
           <div class="mx-box">
@@ -814,6 +943,17 @@
                     <span class="cl">Chinese</span
                     ><img
                       src="img/flags/zh.webp"
+                      width="30"
+                      height="22"
+                      alt=""
+                      class="fl"
+                      loading="lazy"
+                    />
+                  </th>
+                  <th scope="col">
+                    <span class="cl">Traditional Chinese</span
+                    ><img
+                      src="img/flags/zh-Hant.webp"
                       width="30"
                       height="22"
                       alt=""
@@ -1015,234 +1155,172 @@
                   </th>
                   <td class="self"></td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="English → Japanese"
+                    <span class="ok" title="English → Japanese"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="English → Spanish"
+                    <span class="ok" title="English → Spanish"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="English → Portuguese"
+                    <span class="ok" title="English → Portuguese"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="English → Russian"
+                    <span class="ok" title="English → Russian"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="English → French"
+                    <span class="ok" title="English → French"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="English → German"
+                    <span class="ok" title="English → German"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="English → Chinese"
+                    <span class="ok" title="English → Chinese"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="English → Italian"
+                    <span class="ok" title="English → Traditional Chinese"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="English → Polish"
+                    <span class="ok" title="English → Italian"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="English → Thai"
+                    <span class="ok" title="English → Polish"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="English → Hindi"
+                    <span class="ok" title="English → Thai"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="English → Arabic"
+                    <span class="ok" title="English → Hindi"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="English → Indonesian"
+                    <span class="ok" title="English → Arabic"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="English → Turkish"
+                    <span class="ok" title="English → Indonesian"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="English → Korean"
+                    <span class="ok" title="English → Turkish"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="English → Ukrainian"
+                    <span class="ok" title="English → Korean"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="English → Vietnamese"
+                    <span class="ok" title="English → Ukrainian"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="English → Bengali"
+                    <span class="ok" title="English → Vietnamese"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="English → Urdu"
+                    <span class="ok" title="English → Bengali"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="English → Marathi"
+                    <span class="ok" title="English → Urdu"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="English → Telugu"
+                    <span class="ok" title="English → Marathi"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="English → Tamil"
+                    <span class="ok" title="English → Telugu"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="English → Persian"
+                    <span class="ok" title="English → Tamil"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="ok" title="English → Persian"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                 </tr>
                 <tr>
@@ -1259,155 +1337,142 @@
                     </div>
                   </th>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Spanish → English"
+                    <span class="ok" title="Spanish → English"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
+                  <td>
+                    <span class="ok" title="Spanish → Japanese"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
                   <td class="self"></td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Spanish → Portuguese"
+                    <span class="ok" title="Spanish → Portuguese"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Spanish → Russian"
+                    <span class="ok" title="Spanish → Russian"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Spanish → French"
+                    <span class="ok" title="Spanish → French"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Spanish → German"
+                    <span class="ok" title="Spanish → German"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Spanish → Chinese"
+                    <span class="ok" title="Spanish → Chinese"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Spanish → Italian"
+                    <span class="ok" title="Spanish → Traditional Chinese"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Spanish → Polish"
+                    <span class="ok" title="Spanish → Italian"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
-                  </td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Spanish → Hindi"
-                      ><svg width="16" height="16" aria-hidden="true">
-                        <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Spanish → Arabic"
+                    <span class="ok" title="Spanish → Polish"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
-                  </td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Spanish → Turkish"
-                      ><svg width="16" height="16" aria-hidden="true">
-                        <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Spanish → Korean"
-                      ><svg width="16" height="16" aria-hidden="true">
-                        <use href="#check" /></svg
-                    ></span>
+                    <span class="no"><span class="vh">No</span></span>
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Spanish → Ukrainian"
+                    <span class="ok" title="Spanish → Hindi"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Spanish → Vietnamese"
+                    <span class="ok" title="Spanish → Arabic"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="ok" title="Spanish → Turkish"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="ok" title="Spanish → Korean"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="ok" title="Spanish → Ukrainian"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="ok" title="Spanish → Vietnamese"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
                 </tr>
                 <tr>
                   <th scope="row">
@@ -1423,164 +1488,146 @@
                     </div>
                   </th>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="French → English"
+                    <span class="ok" title="French → English"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
-                  </td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="French → Spanish"
-                      ><svg width="16" height="16" aria-hidden="true">
-                        <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="French → Portuguese"
+                    <span class="ok" title="French → Japanese"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="French → Russian"
+                    <span class="ok" title="French → Spanish"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="ok" title="French → Portuguese"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="ok" title="French → Russian"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td class="self"></td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="French → German"
+                    <span class="ok" title="French → German"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="French → Chinese"
+                    <span class="ok" title="French → Chinese"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="French → Italian"
+                    <span class="ok" title="French → Traditional Chinese"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="French → Polish"
+                    <span class="ok" title="French → Italian"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
-                  </td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="French → Hindi"
-                      ><svg width="16" height="16" aria-hidden="true">
-                        <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="French → Arabic"
+                    <span class="ok" title="French → Polish"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="French → Indonesian"
-                      ><svg width="16" height="16" aria-hidden="true">
-                        <use href="#check" /></svg
-                    ></span>
+                    <span class="no"><span class="vh">No</span></span>
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="French → Turkish"
+                    <span class="ok" title="French → Hindi"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="French → Korean"
+                    <span class="ok" title="French → Arabic"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="French → Ukrainian"
+                    <span class="ok" title="French → Indonesian"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="French → Vietnamese"
+                    <span class="ok" title="French → Turkish"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
+                  <td>
+                    <span class="ok" title="French → Korean"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="ok" title="French → Ukrainian"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="ok" title="French → Vietnamese"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
                 </tr>
                 <tr>
                   <th scope="row">
@@ -1596,155 +1643,142 @@
                     </div>
                   </th>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="German → English"
+                    <span class="ok" title="German → English"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
-                  </td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="German → Spanish"
-                      ><svg width="16" height="16" aria-hidden="true">
-                        <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="German → Portuguese"
+                    <span class="ok" title="German → Japanese"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="German → French"
+                    <span class="ok" title="German → Spanish"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="ok" title="German → Portuguese"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="ok" title="German → French"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td class="self"></td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="German → Chinese"
+                    <span class="ok" title="German → Chinese"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="German → Italian"
+                    <span class="ok" title="German → Traditional Chinese"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="German → Polish"
+                    <span class="ok" title="German → Italian"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
-                  </td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="German → Hindi"
-                      ><svg width="16" height="16" aria-hidden="true">
-                        <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="German → Arabic"
+                    <span class="ok" title="German → Polish"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="German → Indonesian"
-                      ><svg width="16" height="16" aria-hidden="true">
-                        <use href="#check" /></svg
-                    ></span>
+                    <span class="no"><span class="vh">No</span></span>
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="German → Turkish"
+                    <span class="ok" title="German → Hindi"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="German → Korean"
+                    <span class="ok" title="German → Arabic"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="German → Ukrainian"
+                    <span class="ok" title="German → Indonesian"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="German → Vietnamese"
+                    <span class="ok" title="German → Turkish"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
+                  <td>
+                    <span class="ok" title="German → Korean"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="ok" title="German → Ukrainian"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="ok" title="German → Vietnamese"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
                 </tr>
                 <tr>
                   <th scope="row">
@@ -1760,146 +1794,134 @@
                     </div>
                   </th>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Italian → English"
+                    <span class="ok" title="Italian → English"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
-                  </td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Italian → Spanish"
-                      ><svg width="16" height="16" aria-hidden="true">
-                        <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Italian → Portuguese"
+                    <span class="ok" title="Italian → Japanese"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Italian → Russian"
+                    <span class="ok" title="Italian → Spanish"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Italian → French"
+                    <span class="ok" title="Italian → Portuguese"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Italian → German"
+                    <span class="ok" title="Italian → Russian"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
+                  <td>
+                    <span class="ok" title="Italian → French"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="ok" title="Italian → German"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
                   <td class="self"></td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Italian → Polish"
+                    <span class="ok" title="Italian → Polish"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
-                  </td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Italian → Hindi"
-                      ><svg width="16" height="16" aria-hidden="true">
-                        <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Italian → Arabic"
-                      ><svg width="16" height="16" aria-hidden="true">
-                        <use href="#check" /></svg
-                    ></span>
-                  </td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Italian → Turkish"
-                      ><svg width="16" height="16" aria-hidden="true">
-                        <use href="#check" /></svg
-                    ></span>
+                    <span class="no"><span class="vh">No</span></span>
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Italian → Korean"
+                    <span class="ok" title="Italian → Hindi"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Italian → Ukrainian"
+                    <span class="ok" title="Italian → Arabic"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Italian → Vietnamese"
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="ok" title="Italian → Turkish"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
+                  <td>
+                    <span class="ok" title="Italian → Korean"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="ok" title="Italian → Ukrainian"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="ok" title="Italian → Vietnamese"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
                 </tr>
                 <tr>
                   <th scope="row">
@@ -1915,146 +1937,130 @@
                     </div>
                   </th>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Portuguese → English"
+                    <span class="ok" title="Portuguese → English"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Portuguese → Spanish"
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="ok" title="Portuguese → Spanish"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td class="self"></td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Portuguese → Russian"
+                    <span class="ok" title="Portuguese → Russian"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Portuguese → French"
+                    <span class="ok" title="Portuguese → French"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Portuguese → German"
+                    <span class="ok" title="Portuguese → German"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
-                  </td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Portuguese → Italian"
-                      ><svg width="16" height="16" aria-hidden="true">
-                        <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Portuguese → Polish"
-                      ><svg width="16" height="16" aria-hidden="true">
-                        <use href="#check" /></svg
-                    ></span>
-                  </td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Portuguese → Hindi"
-                      ><svg width="16" height="16" aria-hidden="true">
-                        <use href="#check" /></svg
-                    ></span>
+                    <span class="no"><span class="vh">No</span></span>
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Portuguese → Arabic"
-                      ><svg width="16" height="16" aria-hidden="true">
-                        <use href="#check" /></svg
-                    ></span>
-                  </td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Portuguese → Turkish"
-                      ><svg width="16" height="16" aria-hidden="true">
-                        <use href="#check" /></svg
-                    ></span>
+                    <span class="no"><span class="vh">No</span></span>
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Portuguese → Korean"
+                    <span class="ok" title="Portuguese → Italian"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Portuguese → Ukrainian"
+                    <span class="ok" title="Portuguese → Polish"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Portuguese → Vietnamese"
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="ok" title="Portuguese → Hindi"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
+                  <td>
+                    <span class="ok" title="Portuguese → Arabic"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="ok" title="Portuguese → Turkish"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="ok" title="Portuguese → Korean"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="ok" title="Portuguese → Ukrainian"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="ok" title="Portuguese → Vietnamese"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
                 </tr>
                 <tr>
                   <th scope="row">
@@ -2070,65 +2076,94 @@
                     </div>
                   </th>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Russian → English"
+                    <span class="ok" title="Russian → English"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Russian → Spanish"
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="ok" title="Russian → Spanish"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
                   <td class="self"></td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Russian → French"
+                    <span class="ok" title="Russian → French"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Russian → German"
+                    <span class="ok" title="Russian → German"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
                 </tr>
                 <tr>
                   <th scope="row">
@@ -2144,65 +2179,114 @@
                     </div>
                   </th>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Chinese → English"
+                    <span class="ok" title="Chinese → English"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
-                  </td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Chinese → Spanish"
-                      ><svg width="16" height="16" aria-hidden="true">
-                        <use href="#check" /></svg
-                    ></span>
-                  </td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Chinese → French"
-                      ><svg width="16" height="16" aria-hidden="true">
-                        <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Chinese → German"
+                    <span class="ok" title="Chinese → Japanese"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="ok" title="Chinese → Spanish"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="ok" title="Chinese → Russian"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="ok" title="Chinese → French"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="ok" title="Chinese → German"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td class="self"></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="ok" title="Chinese → Thai"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="ok" title="Chinese → Korean"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="ok" title="Chinese → Vietnamese"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
                 </tr>
                 <tr>
                   <th scope="row">
@@ -2218,83 +2302,292 @@
                     </div>
                   </th>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Japanese → English"
+                    <span class="ok" title="Japanese → English"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
                   <td class="self"></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Japanese → Chinese"
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="ok" title="Japanese → Chinese"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Japanese → Thai"
+                    <span class="ok" title="Japanese → Traditional Chinese"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Japanese → Indonesian"
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="ok" title="Japanese → Thai"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Japanese → Korean"
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="ok" title="Japanese → Indonesian"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="Yes"
-                      title="Japanese → Vietnamese"
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="ok" title="Japanese → Korean"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">Yes</span></span
+                    >
                   </td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
-                  <td><span class="no" role="img" aria-label="No"></span></td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="ok" title="Japanese → Vietnamese"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">
+                    <div class="rh">
+                      <img
+                        src="img/flags/ko.webp"
+                        width="28"
+                        height="21"
+                        alt=""
+                        class="fl"
+                        loading="lazy"
+                      />Korean
+                    </div>
+                  </th>
+                  <td>
+                    <span class="ok" title="Korean → English"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="ok" title="Korean → Japanese"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td class="self"></td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">
+                    <div class="rh">
+                      <img
+                        src="img/flags/ar.webp"
+                        width="28"
+                        height="21"
+                        alt=""
+                        class="fl"
+                        loading="lazy"
+                      />Arabic
+                    </div>
+                  </th>
+                  <td>
+                    <span class="ok" title="Arabic → English"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">Yes</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td class="self"></td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">No</span></span>
+                  </td>
                 </tr>
               </tbody>
             </table>
@@ -2343,6 +2636,26 @@
               <p>
                 Yes. Export as an Anki file or CSV, with each word's meaning and
                 sentence.
+              </p>
+            </div>
+            <div>
+              <h3>Which languages can I learn?</h3>
+              <p>
+                English, Spanish, French, German, Italian, Portuguese, Russian,
+                Chinese, Japanese, Korean and Arabic, with meanings in 24
+                languages. The table above shows every pair.
+              </p>
+            </div>
+            <div>
+              <h3>
+                How is Langle different from other language-learning extensions?
+              </h3>
+              <p>
+                Every feature is free, where similar tools charge a subscription
+                for extras. It works on any web page and on PDFs, not just video
+                sites, and an iPhone app can share your word list. It colors
+                only the words you probably don't know yet, for your level. And
+                it needs no account and has no servers.
               </p>
             </div>
           </div>

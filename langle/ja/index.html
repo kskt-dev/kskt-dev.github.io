@@ -3,7 +3,9 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Langle：YouTube や Netflix、ウェブ記事で外国語を学ぶ</title>
+    <title>
+      Langle：YouTube や Netflix で外国語を学べる無料の Chrome 拡張機能
+    </title>
     <meta
       name="description"
       content="YouTube・Netflix・Prime Video の字幕、記事、PDF で外国語を学べます。単語にカーソルを合わせるかタップすると意味がわかり、そのまま保存できます。無料の Chrome 拡張機能と iPhone アプリです。"
@@ -21,6 +23,21 @@
     />
     <link
       rel="alternate"
+      hreflang="es"
+      href="https://kskt-dev.github.io/langle/es/"
+    />
+    <link
+      rel="alternate"
+      hreflang="fr"
+      href="https://kskt-dev.github.io/langle/fr/"
+    />
+    <link
+      rel="alternate"
+      hreflang="de"
+      href="https://kskt-dev.github.io/langle/de/"
+    />
+    <link
+      rel="alternate"
       hreflang="x-default"
       href="https://kskt-dev.github.io/langle/"
     />
@@ -32,7 +49,7 @@
     <meta property="og:site_name" content="Langle" />
     <meta
       property="og:title"
-      content="Langle：YouTube や Netflix、ウェブ記事で外国語を学ぶ"
+      content="Langle：YouTube や Netflix で外国語を学べる無料の Chrome 拡張機能"
     />
     <meta
       property="og:description"
@@ -83,7 +100,19 @@
             },
             "publisher": {
               "@id": "https://kskt-dev.github.io/langle/#publisher"
-            }
+            },
+            "featureList": [
+              "カーソルやタップで意味を表示",
+              "フレーズを選んで調べる",
+              "2 言語字幕と文字起こし",
+              "動画サイト：YouTube, Netflix, Prime Video",
+              "あらゆるウェブページ",
+              "PDF",
+              "単語やフレーズを保存",
+              "デバイス間で同期",
+              "Anki や CSV にエクスポート",
+              "デバイス上の AI で文脈に合った意味"
+            ]
           },
           {
             "@type": "MobileApplication",
@@ -102,14 +131,120 @@
             },
             "publisher": {
               "@id": "https://kskt-dev.github.io/langle/#publisher"
-            }
+            },
+            "featureList": [
+              "カーソルやタップで意味を表示",
+              "フレーズを選んで調べる",
+              "2 言語字幕と文字起こし",
+              "動画サイト：YouTube, Prime Video",
+              "あらゆるウェブページ",
+              "単語やフレーズを保存",
+              "デバイス間で同期",
+              "Anki や CSV にエクスポート",
+              "デバイス上の AI で文脈に合った意味"
+            ]
           },
           {
             "@type": "Organization",
             "@id": "https://kskt-dev.github.io/langle/#publisher",
             "name": "Langle",
             "url": "https://kskt-dev.github.io/langle/ja/",
-            "logo": "https://kskt-dev.github.io/langle/apple-touch-icon.png"
+            "logo": "https://kskt-dev.github.io/langle/apple-touch-icon.png",
+            "email": "contact@langle.kskt.dev",
+            "sameAs": [
+              "https://chromewebstore.google.com/detail/dldcjcapnikfmodbgnnlbkilbcepnbnf"
+            ]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://kskt-dev.github.io/langle/ja/#webpage",
+            "url": "https://kskt-dev.github.io/langle/ja/",
+            "name": "Langle：YouTube や Netflix で外国語を学べる無料の Chrome 拡張機能",
+            "description": "YouTube・Netflix・Prime Video の字幕、記事、PDF で外国語を学べます。単語にカーソルを合わせるかタップすると意味がわかり、そのまま保存できます。無料の Chrome 拡張機能と iPhone アプリです。",
+            "inLanguage": "ja",
+            "about": [
+              {
+                "@id": "https://kskt-dev.github.io/langle/#chrome"
+              },
+              {
+                "@id": "https://kskt-dev.github.io/langle/#iphone"
+              }
+            ],
+            "publisher": {
+              "@id": "https://kskt-dev.github.io/langle/#publisher"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://kskt-dev.github.io/langle/ja/#faq",
+            "url": "https://kskt-dev.github.io/langle/ja/",
+            "inLanguage": "ja",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Langle は無料ですか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "はい。すべての機能を無料で使えます。有料プランも、お試し期間も、会員登録もありません。iPhone アプリでは Langle 自身の画面に小さなバナー広告が表示されますが、動画やページの上には表示されません。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "アカウントは必要ですか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "いいえ。Langle にはサーバーがありません。Google ドライブへの接続は任意で、Langle がそこに保存したデータを開けるのはあなただけです。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "パソコンとスマホで一緒に使えますか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "はい。両方で同じ Google ドライブに接続すれば、同じ単語帳を使えます。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Android アプリや Firefox 版はありますか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Android アプリは準備中です。Firefox 版はまだありません。Langle はパソコンの Chrome と iPhone で使えます。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "どのレベル向けですか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "知っている単語が約 1,000 語から 15,000 語まで、すべてのレベルに対応しています。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "単語を Anki で復習できますか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "はい。Anki 用のファイルや CSV にエクスポートできます。それぞれの単語の意味と文も含まれます。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "どの言語を学べますか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "英語、スペイン語、フランス語、ドイツ語、イタリア語、ポルトガル語、ロシア語、中国語、日本語、韓国語、アラビア語を学べます。意味は 24 言語で表示できます。組み合わせは上の表のとおりです。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Langle はほかの語学学習用の拡張機能と何が違いますか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "似たツールでは追加機能にサブスクリプションが必要なことが多いですが、Langle はすべての機能が無料です。動画サイトだけでなく、あらゆるウェブページや PDF でも使え、iPhone アプリと単語帳を共有できます。色がつくのは、あなたのレベルでまだ知らないと思われる単語だけです。アカウントもサーバーもありません。"
+                }
+              }
+            ]
           }
         ]
       }
@@ -142,6 +277,29 @@
           fill="none"
           stroke="#0b7f65"
           stroke-width="3.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </symbol>
+      <symbol id="globe" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+        >
+          <circle cx="12" cy="12" r="9" />
+          <path
+            d="M3 12h18M12 3c2.5 2.7 3.6 5.7 3.6 9s-1.1 6.3-3.6 9M12 3c-2.5 2.7-3.6 5.7-3.6 9s1.1 6.3 3.6 9"
+          />
+        </g>
+      </symbol>
+      <symbol id="caret" viewBox="0 0 10 10">
+        <path
+          d="M2 3.5l3 3 3-3"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
           stroke-linecap="round"
           stroke-linejoin="round"
         />
@@ -225,8 +383,39 @@
         >
         <nav aria-label="Sections">
           <a href="#devices">Chrome と iPhone</a
-          ><a href="#languages">対応言語</a><a href="#faq">よくある質問</a
-          ><a class="lang" href="../" hreflang="en" lang="en">English</a>
+          ><a href="#languages">対応言語</a><a href="#faq">よくある質問</a>
+          <details class="langs">
+            <summary class="langs-now">
+              <svg width="16" height="16" aria-hidden="true">
+                <use href="#globe" /></svg
+              >日本語<svg width="10" height="10" aria-hidden="true">
+                <use href="#caret" />
+              </svg>
+            </summary>
+            <ul>
+              <li>
+                <a href="/langle/" hreflang="en" lang="en">English</a>
+              </li>
+              <li>
+                <a
+                  href="/langle/ja/"
+                  aria-current="page"
+                  hreflang="ja"
+                  lang="ja"
+                  >日本語</a
+                >
+              </li>
+              <li>
+                <a href="/langle/es/" hreflang="es" lang="es">Español</a>
+              </li>
+              <li>
+                <a href="/langle/fr/" hreflang="fr" lang="fr">Français</a>
+              </li>
+              <li>
+                <a href="/langle/de/" hreflang="de" lang="de">Deutsch</a>
+              </li>
+            </ul>
+          </details>
         </nav>
       </div>
     </header>
@@ -376,22 +565,20 @@
                 <td>
                   <span
                     class="yes"
-                    role="img"
-                    aria-label="対応"
                     title="カーソルやタップで意味を表示：Chrome 拡張機能"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">対応</span></span
+                  >
                 </td>
                 <td>
                   <span
                     class="yes"
-                    role="img"
-                    aria-label="対応"
                     title="カーソルやタップで意味を表示：iPhone アプリ"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">対応</span></span
+                  >
                 </td>
               </tr>
               <tr>
@@ -404,22 +591,20 @@
                 <td>
                   <span
                     class="yes"
-                    role="img"
-                    aria-label="対応"
                     title="フレーズを選んで調べる：Chrome 拡張機能"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">対応</span></span
+                  >
                 </td>
                 <td>
                   <span
                     class="yes"
-                    role="img"
-                    aria-label="対応"
                     title="フレーズを選んで調べる：iPhone アプリ"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">対応</span></span
+                  >
                 </td>
               </tr>
               <tr>
@@ -430,68 +615,48 @@
                 <td>
                   <span
                     class="yes"
-                    role="img"
-                    aria-label="対応"
                     title="2 言語字幕と文字起こし：Chrome 拡張機能"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">対応</span></span
+                  >
                 </td>
                 <td>
                   <span
                     class="yes"
-                    role="img"
-                    aria-label="対応"
                     title="2 言語字幕と文字起こし：iPhone アプリ"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">対応</span></span
+                  >
                 </td>
               </tr>
               <tr>
                 <th scope="row"><span class="ff">動画サイト</span></th>
                 <td>
                   <span class="sites"
-                    ><span
-                      class="si"
-                      role="img"
-                      aria-label="YouTube"
-                      title="YouTube"
+                    ><span class="si" title="YouTube"
                       ><svg width="30" height="21" aria-hidden="true">
                         <use href="#youtube" /></svg></span
-                    ><span
-                      class="si"
-                      role="img"
-                      aria-label="Netflix"
-                      title="Netflix"
+                    ><span class="si" title="Netflix"
                       ><svg width="30" height="30" aria-hidden="true">
                         <use href="#netflix" /></svg></span
-                    ><span
-                      class="si"
-                      role="img"
-                      aria-label="Prime Video"
-                      title="Prime Video"
+                    ><span class="si" title="Prime Video"
                       ><svg width="30" height="30" aria-hidden="true">
                         <use href="#prime" /></svg></span
-                  ></span>
+                    ><span class="vh">YouTube, Netflix, Prime Video</span></span
+                  >
                 </td>
                 <td>
                   <span class="sites"
-                    ><span
-                      class="si"
-                      role="img"
-                      aria-label="YouTube"
-                      title="YouTube"
+                    ><span class="si" title="YouTube"
                       ><svg width="30" height="21" aria-hidden="true">
                         <use href="#youtube" /></svg></span
-                    ><span
-                      class="si"
-                      role="img"
-                      aria-label="Prime Video"
-                      title="Prime Video"
+                    ><span class="si" title="Prime Video"
                       ><svg width="30" height="30" aria-hidden="true">
                         <use href="#prime" /></svg></span
-                  ></span>
+                    ><span class="vh">YouTube, Prime Video</span></span
+                  >
                 </td>
               </tr>
               <tr>
@@ -502,22 +667,18 @@
                 <td>
                   <span
                     class="yes"
-                    role="img"
-                    aria-label="対応"
                     title="あらゆるウェブページ：Chrome 拡張機能"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">対応</span></span
+                  >
                 </td>
                 <td>
-                  <span
-                    class="yes"
-                    role="img"
-                    aria-label="対応"
-                    title="あらゆるウェブページ：iPhone アプリ"
+                  <span class="yes" title="あらゆるウェブページ：iPhone アプリ"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">対応</span></span
+                  >
                 </td>
               </tr>
               <tr>
@@ -526,22 +687,16 @@
                   ><span class="fn">Langle PDF ビューア</span>
                 </th>
                 <td>
-                  <span
-                    class="yes"
-                    role="img"
-                    aria-label="対応"
-                    title="PDF：Chrome 拡張機能"
+                  <span class="yes" title="PDF：Chrome 拡張機能"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">対応</span></span
+                  >
                 </td>
                 <td>
-                  <span
-                    class="nope"
-                    role="img"
-                    aria-label="非対応"
-                    title="PDF：iPhone アプリにはありません"
-                    >—</span
+                  <span class="nope" title="PDF：iPhone アプリにはありません"
+                    ><span aria-hidden="true">—</span
+                    ><span class="vh">非対応</span></span
                   >
                 </td>
               </tr>
@@ -553,22 +708,18 @@
                 <td>
                   <span
                     class="yes"
-                    role="img"
-                    aria-label="対応"
                     title="単語やフレーズを保存：Chrome 拡張機能"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">対応</span></span
+                  >
                 </td>
                 <td>
-                  <span
-                    class="yes"
-                    role="img"
-                    aria-label="対応"
-                    title="単語やフレーズを保存：iPhone アプリ"
+                  <span class="yes" title="単語やフレーズを保存：iPhone アプリ"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">対応</span></span
+                  >
                 </td>
               </tr>
               <tr>
@@ -580,24 +731,18 @@
                   >
                 </th>
                 <td>
-                  <span
-                    class="yes"
-                    role="img"
-                    aria-label="対応"
-                    title="デバイス間で同期：Chrome 拡張機能"
+                  <span class="yes" title="デバイス間で同期：Chrome 拡張機能"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">対応</span></span
+                  >
                 </td>
                 <td>
-                  <span
-                    class="yes"
-                    role="img"
-                    aria-label="対応"
-                    title="デバイス間で同期：iPhone アプリ"
+                  <span class="yes" title="デバイス間で同期：iPhone アプリ"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">対応</span></span
+                  >
                 </td>
               </tr>
               <tr>
@@ -607,22 +752,20 @@
                 <td>
                   <span
                     class="yes"
-                    role="img"
-                    aria-label="対応"
                     title="Anki や CSV にエクスポート：Chrome 拡張機能"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">対応</span></span
+                  >
                 </td>
                 <td>
                   <span
                     class="yes"
-                    role="img"
-                    aria-label="対応"
                     title="Anki や CSV にエクスポート：iPhone アプリ"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">対応</span></span
+                  >
                 </td>
               </tr>
               <tr>
@@ -638,22 +781,20 @@
                 <td>
                   <span
                     class="yes"
-                    role="img"
-                    aria-label="対応"
                     title="デバイス上の AI で<wbr>文脈に合った意味：Chrome 拡張機能"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">対応</span></span
+                  >
                 </td>
                 <td>
                   <span
                     class="yes"
-                    role="img"
-                    aria-label="対応"
                     title="デバイス上の AI で<wbr>文脈に合った意味：iPhone アプリ"
                     ><svg width="16" height="16" aria-hidden="true">
                       <use href="#check" /></svg
-                  ></span>
+                    ><span class="vh">対応</span></span
+                  >
                 </td>
               </tr>
             </tbody>
@@ -663,7 +804,7 @@
       <div class="light">
         <section id="devices" class="wrap devices">
           <h2 class="band-title center">
-            パソコンと<wbr />スマホで、<br />ひとつの単語帳
+            パソコンと<wbr />スマホで、 <br />ひとつの単語帳
           </h2>
           <div class="dev-grid">
             <div class="dev">
@@ -724,8 +865,9 @@
           <div class="center">
             <h2 class="band-title">たくさんの<wbr />言語に対応</h2>
             <p class="lead">
-              現在 24 言語に対応し、<span>今後も増やしていきます</span>。Langle
-              の画面表示は 16 言語に対応しています。
+              11 言語を学べて、意味は 24
+              言語で表示できます。<span>今後も増やしていきます</span>。Langle
+              の画面表示は 17 言語に対応しています。
             </p>
           </div>
           <div class="mx-box">
@@ -817,6 +959,17 @@
                     <span class="cl">中国語</span
                     ><img
                       src="../img/flags/zh.webp"
+                      width="30"
+                      height="22"
+                      alt=""
+                      class="fl"
+                      loading="lazy"
+                    />
+                  </th>
+                  <th scope="col">
+                    <span class="cl">中国語（繁体字）</span
+                    ><img
+                      src="../img/flags/zh-Hant.webp"
                       width="30"
                       height="22"
                       alt=""
@@ -1018,234 +1171,172 @@
                   </th>
                   <td class="self"></td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="英語 → 日本語"
+                    <span class="ok" title="英語 → 日本語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="英語 → スペイン語"
+                    <span class="ok" title="英語 → スペイン語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="英語 → ポルトガル語"
+                    <span class="ok" title="英語 → ポルトガル語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="英語 → ロシア語"
+                    <span class="ok" title="英語 → ロシア語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="英語 → フランス語"
+                    <span class="ok" title="英語 → フランス語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="英語 → ドイツ語"
+                    <span class="ok" title="英語 → ドイツ語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="英語 → 中国語"
+                    <span class="ok" title="英語 → 中国語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="英語 → イタリア語"
+                    <span class="ok" title="英語 → 中国語（繁体字）"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="英語 → ポーランド語"
+                    <span class="ok" title="英語 → イタリア語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="英語 → タイ語"
+                    <span class="ok" title="英語 → ポーランド語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="英語 → ヒンディー語"
+                    <span class="ok" title="英語 → タイ語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="英語 → アラビア語"
+                    <span class="ok" title="英語 → ヒンディー語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="英語 → インドネシア語"
+                    <span class="ok" title="英語 → アラビア語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="英語 → トルコ語"
+                    <span class="ok" title="英語 → インドネシア語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="英語 → 韓国語"
+                    <span class="ok" title="英語 → トルコ語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="英語 → ウクライナ語"
+                    <span class="ok" title="英語 → 韓国語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="英語 → ベトナム語"
+                    <span class="ok" title="英語 → ウクライナ語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="英語 → ベンガル語"
+                    <span class="ok" title="英語 → ベトナム語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="英語 → ウルドゥー語"
+                    <span class="ok" title="英語 → ベンガル語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="英語 → マラーティー語"
+                    <span class="ok" title="英語 → ウルドゥー語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="英語 → テルグ語"
+                    <span class="ok" title="英語 → マラーティー語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="英語 → タミル語"
+                    <span class="ok" title="英語 → テルグ語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="英語 → ペルシア語"
+                    <span class="ok" title="英語 → タミル語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="ok" title="英語 → ペルシア語"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                 </tr>
                 <tr>
@@ -1262,172 +1353,141 @@
                     </div>
                   </th>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="スペイン語 → 英語"
+                    <span class="ok" title="スペイン語 → 英語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="ok" title="スペイン語 → 日本語"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td class="self"></td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="スペイン語 → ポルトガル語"
+                    <span class="ok" title="スペイン語 → ポルトガル語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="スペイン語 → ロシア語"
+                    <span class="ok" title="スペイン語 → ロシア語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="スペイン語 → フランス語"
+                    <span class="ok" title="スペイン語 → フランス語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="スペイン語 → ドイツ語"
+                    <span class="ok" title="スペイン語 → ドイツ語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="スペイン語 → 中国語"
+                    <span class="ok" title="スペイン語 → 中国語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="スペイン語 → イタリア語"
+                    <span class="ok" title="スペイン語 → 中国語（繁体字）"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="スペイン語 → ポーランド語"
+                    <span class="ok" title="スペイン語 → イタリア語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
-                  </td>
-                  <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="スペイン語 → ヒンディー語"
+                    <span class="ok" title="スペイン語 → ポーランド語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="スペイン語 → アラビア語"
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="ok" title="スペイン語 → ヒンディー語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
-                  </td>
-                  <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="スペイン語 → トルコ語"
+                    <span class="ok" title="スペイン語 → アラビア語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="スペイン語 → 韓国語"
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="ok" title="スペイン語 → トルコ語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="スペイン語 → ウクライナ語"
+                    <span class="ok" title="スペイン語 → 韓国語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="スペイン語 → ベトナム語"
+                    <span class="ok" title="スペイン語 → ウクライナ語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="ok" title="スペイン語 → ベトナム語"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                 </tr>
                 <tr>
@@ -1444,179 +1504,145 @@
                     </div>
                   </th>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="フランス語 → 英語"
+                    <span class="ok" title="フランス語 → 英語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
-                  </td>
-                  <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="フランス語 → スペイン語"
+                    <span class="ok" title="フランス語 → 日本語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="フランス語 → ポルトガル語"
+                    <span class="ok" title="フランス語 → スペイン語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="フランス語 → ロシア語"
+                    <span class="ok" title="フランス語 → ポルトガル語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="ok" title="フランス語 → ロシア語"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td class="self"></td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="フランス語 → ドイツ語"
+                    <span class="ok" title="フランス語 → ドイツ語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="フランス語 → 中国語"
+                    <span class="ok" title="フランス語 → 中国語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="フランス語 → イタリア語"
+                    <span class="ok" title="フランス語 → 中国語（繁体字）"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="フランス語 → ポーランド語"
+                    <span class="ok" title="フランス語 → イタリア語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
-                  </td>
-                  <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="フランス語 → ヒンディー語"
+                    <span class="ok" title="フランス語 → ポーランド語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="フランス語 → アラビア語"
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="ok" title="フランス語 → ヒンディー語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="フランス語 → インドネシア語"
+                    <span class="ok" title="フランス語 → アラビア語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="フランス語 → トルコ語"
+                    <span class="ok" title="フランス語 → インドネシア語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="フランス語 → 韓国語"
+                    <span class="ok" title="フランス語 → トルコ語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="フランス語 → ウクライナ語"
+                    <span class="ok" title="フランス語 → 韓国語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="フランス語 → ベトナム語"
+                    <span class="ok" title="フランス語 → ウクライナ語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="ok" title="フランス語 → ベトナム語"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                 </tr>
                 <tr>
@@ -1633,172 +1659,141 @@
                     </div>
                   </th>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="ドイツ語 → 英語"
+                    <span class="ok" title="ドイツ語 → 英語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
-                  </td>
-                  <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="ドイツ語 → スペイン語"
+                    <span class="ok" title="ドイツ語 → 日本語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="ドイツ語 → ポルトガル語"
+                    <span class="ok" title="ドイツ語 → スペイン語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
-                  </td>
-                  <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="ドイツ語 → フランス語"
+                    <span class="ok" title="ドイツ語 → ポルトガル語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="ok" title="ドイツ語 → フランス語"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td class="self"></td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="ドイツ語 → 中国語"
+                    <span class="ok" title="ドイツ語 → 中国語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="ドイツ語 → イタリア語"
+                    <span class="ok" title="ドイツ語 → 中国語（繁体字）"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="ドイツ語 → ポーランド語"
+                    <span class="ok" title="ドイツ語 → イタリア語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
-                  </td>
-                  <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="ドイツ語 → ヒンディー語"
+                    <span class="ok" title="ドイツ語 → ポーランド語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="ドイツ語 → アラビア語"
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="ok" title="ドイツ語 → ヒンディー語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="ドイツ語 → インドネシア語"
+                    <span class="ok" title="ドイツ語 → アラビア語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="ドイツ語 → トルコ語"
+                    <span class="ok" title="ドイツ語 → インドネシア語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="ドイツ語 → 韓国語"
+                    <span class="ok" title="ドイツ語 → トルコ語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="ドイツ語 → ウクライナ語"
+                    <span class="ok" title="ドイツ語 → 韓国語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="ドイツ語 → ベトナム語"
+                    <span class="ok" title="ドイツ語 → ウクライナ語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="ok" title="ドイツ語 → ベトナム語"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                 </tr>
                 <tr>
@@ -1815,165 +1810,133 @@
                     </div>
                   </th>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="イタリア語 → 英語"
+                    <span class="ok" title="イタリア語 → 英語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
-                  </td>
-                  <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="イタリア語 → スペイン語"
+                    <span class="ok" title="イタリア語 → 日本語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="イタリア語 → ポルトガル語"
+                    <span class="ok" title="イタリア語 → スペイン語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="イタリア語 → ロシア語"
+                    <span class="ok" title="イタリア語 → ポルトガル語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="イタリア語 → フランス語"
+                    <span class="ok" title="イタリア語 → ロシア語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="イタリア語 → ドイツ語"
+                    <span class="ok" title="イタリア語 → フランス語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="ok" title="イタリア語 → ドイツ語"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">対応</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td class="self"></td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="イタリア語 → ポーランド語"
+                    <span class="ok" title="イタリア語 → ポーランド語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="イタリア語 → ヒンディー語"
+                    <span class="ok" title="イタリア語 → ヒンディー語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="イタリア語 → アラビア語"
+                    <span class="ok" title="イタリア語 → アラビア語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="イタリア語 → トルコ語"
+                    <span class="ok" title="イタリア語 → トルコ語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="イタリア語 → 韓国語"
+                    <span class="ok" title="イタリア語 → 韓国語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="イタリア語 → ウクライナ語"
+                    <span class="ok" title="イタリア語 → ウクライナ語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="イタリア語 → ベトナム語"
+                    <span class="ok" title="イタリア語 → ベトナム語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                 </tr>
                 <tr>
@@ -1990,165 +1953,129 @@
                     </div>
                   </th>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="ポルトガル語 → 英語"
+                    <span class="ok" title="ポルトガル語 → 英語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="ポルトガル語 → スペイン語"
+                    <span class="ok" title="ポルトガル語 → スペイン語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td class="self"></td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="ポルトガル語 → ロシア語"
+                    <span class="ok" title="ポルトガル語 → ロシア語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="ポルトガル語 → フランス語"
+                    <span class="ok" title="ポルトガル語 → フランス語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="ポルトガル語 → ドイツ語"
+                    <span class="ok" title="ポルトガル語 → ドイツ語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="ポルトガル語 → イタリア語"
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="ok" title="ポルトガル語 → イタリア語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="ポルトガル語 → ポーランド語"
+                    <span class="ok" title="ポルトガル語 → ポーランド語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="ポルトガル語 → ヒンディー語"
+                    <span class="ok" title="ポルトガル語 → ヒンディー語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="ポルトガル語 → アラビア語"
+                    <span class="ok" title="ポルトガル語 → アラビア語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="ポルトガル語 → トルコ語"
+                    <span class="ok" title="ポルトガル語 → トルコ語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="ポルトガル語 → 韓国語"
+                    <span class="ok" title="ポルトガル語 → 韓国語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="ポルトガル語 → ウクライナ語"
+                    <span class="ok" title="ポルトガル語 → ウクライナ語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="ポルトガル語 → ベトナム語"
+                    <span class="ok" title="ポルトガル語 → ベトナム語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                 </tr>
                 <tr>
@@ -2165,102 +2092,93 @@
                     </div>
                   </th>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="ロシア語 → 英語"
+                    <span class="ok" title="ロシア語 → 英語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="ロシア語 → スペイン語"
+                    <span class="ok" title="ロシア語 → スペイン語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td class="self"></td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="ロシア語 → フランス語"
+                    <span class="ok" title="ロシア語 → フランス語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="ロシア語 → ドイツ語"
+                    <span class="ok" title="ロシア語 → ドイツ語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                 </tr>
                 <tr>
@@ -2277,102 +2195,113 @@
                     </div>
                   </th>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="中国語 → 英語"
+                    <span class="ok" title="中国語 → 英語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
-                  </td>
-                  <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="中国語 → スペイン語"
+                    <span class="ok" title="中国語 → 日本語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
-                  </td>
-                  <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
-                  </td>
-                  <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="中国語 → フランス語"
+                    <span class="ok" title="中国語 → スペイン語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="中国語 → ドイツ語"
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="ok" title="中国語 → ロシア語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="ok" title="中国語 → フランス語"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">対応</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="ok" title="中国語 → ドイツ語"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td class="self"></td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="ok" title="中国語 → タイ語"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="ok" title="中国語 → 韓国語"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="ok" title="中国語 → ベトナム語"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                 </tr>
                 <tr>
@@ -2389,116 +2318,291 @@
                     </div>
                   </th>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="日本語 → 英語"
+                    <span class="ok" title="日本語 → 英語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td class="self"></td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="日本語 → 中国語"
+                    <span class="ok" title="日本語 → 中国語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
-                  </td>
-                  <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
-                  </td>
-                  <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="日本語 → タイ語"
+                    <span class="ok" title="日本語 → 中国語（繁体字）"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="日本語 → インドネシア語"
+                    <span class="ok" title="日本語 → タイ語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="日本語 → 韓国語"
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="ok" title="日本語 → インドネシア語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span
-                      class="ok"
-                      role="img"
-                      aria-label="対応"
-                      title="日本語 → ベトナム語"
+                    <span class="ok" title="日本語 → 韓国語"
                       ><svg width="16" height="16" aria-hidden="true">
                         <use href="#check" /></svg
-                    ></span>
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="ok" title="日本語 → ベトナム語"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">対応</span></span
+                    >
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                   <td>
-                    <span class="no" role="img" aria-label="非対応"></span>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">
+                    <div class="rh">
+                      <img
+                        src="../img/flags/ko.webp"
+                        width="28"
+                        height="21"
+                        alt=""
+                        class="fl"
+                        loading="lazy"
+                      />韓国語
+                    </div>
+                  </th>
+                  <td>
+                    <span class="ok" title="韓国語 → 英語"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">対応</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="ok" title="韓国語 → 日本語"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">対応</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td class="self"></td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">
+                    <div class="rh">
+                      <img
+                        src="../img/flags/ar.webp"
+                        width="28"
+                        height="21"
+                        alt=""
+                        class="fl"
+                        loading="lazy"
+                      />アラビア語
+                    </div>
+                  </th>
+                  <td>
+                    <span class="ok" title="アラビア語 → 英語"
+                      ><svg width="16" height="16" aria-hidden="true">
+                        <use href="#check" /></svg
+                      ><span class="vh">対応</span></span
+                    >
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td class="self"></td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
+                  </td>
+                  <td>
+                    <span class="no"><span class="vh">非対応</span></span>
                   </td>
                 </tr>
               </tbody>
@@ -2552,6 +2656,22 @@
               <p>
                 はい。Anki 用のファイルや CSV
                 にエクスポートできます。それぞれの単語の意味と文も含まれます。
+              </p>
+            </div>
+            <div>
+              <h3>どの言語を学べますか？</h3>
+              <p>
+                英語、スペイン語、フランス語、ドイツ語、イタリア語、ポルトガル語、ロシア語、中国語、日本語、韓国語、アラビア語を学べます。意味は
+                24 言語で表示できます。組み合わせは上の表のとおりです。
+              </p>
+            </div>
+            <div>
+              <h3>Langle はほかの語学学習用の拡張機能と何が違いますか？</h3>
+              <p>
+                似たツールでは追加機能にサブスクリプションが必要なことが多いですが、Langle
+                はすべての機能が無料です。動画サイトだけでなく、あらゆるウェブページや
+                PDF でも使え、iPhone
+                アプリと単語帳を共有できます。色がつくのは、あなたのレベルでまだ知らないと思われる単語だけです。アカウントもサーバーもありません。
               </p>
             </div>
           </div>
